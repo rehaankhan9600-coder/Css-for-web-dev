@@ -1,0 +1,22 @@
+// Basic Styling for the Webpage
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f8;
+  text-align: center;
+}
+
+h1 {
+  color: #2563eb;
+  font-size: 48px;
+}
+
+.intro {
+  color: #334155;
+  font-size: 20px;
+}
+
+#highlight {
+  background-color: #fde68a;
+  padding: 10px;
+  border-radius: 8px;
+}
